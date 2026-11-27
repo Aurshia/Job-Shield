@@ -1,0 +1,30 @@
+{
+  "rows_loaded": 17880,
+  "exact_duplicate_texts_removed": 2007,
+  "rows_after_dedup": 15873,
+  "seed": 42,
+  "splits": [
+    {
+      "split": "train",
+      "rows": 11337,
+      "fraudulent": 509,
+      "fraud_share": 0.0449,
+      "groups": 11009
+    },
+    {
+      "split": "val",
+      "rows": 2268,
+      "fraudulent": 102,
+      "fraud_share": 0.045,
+      "groups": 2202
+    },
+    {
+      "split": "test",
+      "rows": 2268,
+      "fraudulent": 102,
+      "fraud_share": 0.045,
+      "groups": 2202
+    }
+  ],
+  "leakage_checks": "no shared group, text or job_id between any two splits"
+}

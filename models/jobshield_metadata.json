@@ -1,0 +1,65 @@
+{
+  "trained_at": "2026-11-27T09:23:08+00:00",
+  "python": "3.14.3",
+  "sklearn": "1.9.1",
+  "seed": 42,
+  "model": "svm",
+  "params": {
+    "C": "1.0",
+    "class_weight": "None"
+  },
+  "input_fields": [
+    "title",
+    "company_profile",
+    "description",
+    "requirements",
+    "benefits"
+  ],
+  "text_builder": "app.ml.preprocess.build_text",
+  "splits": [
+    {
+      "split": "train",
+      "rows": 11337,
+      "fraudulent": 509,
+      "fraud_share": 0.0449,
+      "groups": 11009
+    },
+    {
+      "split": "val",
+      "rows": 2268,
+      "fraudulent": 102,
+      "fraud_share": 0.045,
+      "groups": 2202
+    },
+    {
+      "split": "test",
+      "rows": 2268,
+      "fraudulent": 102,
+      "fraud_share": 0.045,
+      "groups": 2202
+    }
+  ],
+  "validation_metrics": {
+    "threshold": -0.71116,
+    "precision": 0.6049,
+    "recall": 0.9608,
+    "f1": 0.7424,
+    "pr_auc": 0.9239,
+    "tp": 98,
+    "fp": 64,
+    "fn": 4,
+    "tn": 2102
+  },
+  "test_metrics": {
+    "threshold": -0.71116,
+    "precision": 0.5082,
+    "recall": 0.9118,
+    "f1": 0.6526,
+    "pr_auc": 0.897,
+    "tp": 93,
+    "fp": 90,
+    "fn": 9,
+    "tn": 2076
+  },
+  "limitations": "EMSCAD ads (about 2012-2014, English). Flags ads for review; not proof of fraud."
+}

@@ -1,0 +1,92 @@
+{
+  "selected": {
+    "id": 6,
+    "model": "svm",
+    "params": {
+      "C": "1.0",
+      "class_weight": "None"
+    },
+    "threshold_rule": "highest recall with precision >= 0.6",
+    "threshold": -0.71116,
+    "precision": 0.6049,
+    "recall": 0.9608,
+    "f1": 0.7424,
+    "pr_auc": 0.9239,
+    "tp": 98,
+    "fp": 64,
+    "fn": 4,
+    "tn": 2102
+  },
+  "selection_rule": "highest validation PR-AUC (ties: higher F1); threshold = highest recall with precision >= 0.6 on validation. Reason: a missed scam costs more than an extra manual review.",
+  "validation_errors": {
+    "false_positives": [
+      {
+        "job_id": 4084,
+        "score": 0.4466,
+        "text": "[title] Accounting Assistant [description] We know your career is among the most important things in your life. Our company is currently seeking a Assistant Accountant.The role will involve, but will not be limited to:-Collating, analysing and challenging information provided in support of claims.-U"
+      },
+      {
+        "job_id": 2622,
+        "score": 0.0892,
+        "text": "[title] DATA ENTRY CLERK SPECIALIST [description] Data Entry Clerk Specialist serves to support the Director of Operatuions within the Administrative or other areas as assigned in a Deputy Registrar's office of the Department of Motor Vehicles. [requirements] Support the Administrative area of the D"
+      },
+      {
+        "job_id": 6907,
+        "score": -0.119,
+        "text": "[title] Administrative Assistant [description] Open/close office, manage phones, greet and direct visitor'sProvide one-on-one assistance to the President of companyMaintain calendars and appointment schedulesOversight & reporting of A/R and accounts payableGeneral office duties: email, mail sorting,"
+      },
+      {
+        "job_id": 5853,
+        "score": -0.2307,
+        "text": "[title] Tankage [description] A company in oil & gas that has grown into one of Malaysia\u2019s leading integrated specialist technical services providers to the oil, gas and petrochemical industry. [requirements] Degree in Mechanical EngineeringMinimum 5 years relevant experience with Multi Discipline E"
+      },
+      {
+        "job_id": 1200,
+        "score": -0.3452,
+        "text": "[title] Casual/Part-Time Position [description] Our International Company is seeking an active employee. We give a work for everybody.Part-Time $430 per a week.Basic characteristics:\u00b7 Energy\u00b7 Enthusiasm\u00b7 Willingness to learn\u00b7 Strong work ethic\u00b7 ReliabilityWe are looking forward for your CV with your"
+      },
+      {
+        "job_id": 6785,
+        "score": -0.3751,
+        "text": "[title] Receptionist [description] Quest College is seeking an individual to join the staff as a Receptionist Requirements:Professional demeanorUpbeat and positive attitudeProficient with Microsoft Word, Excel, Outlook, Internet ExplorerGreat telephone etiquetteMust be able to work Monday \u2013 Friday a"
+      },
+      {
+        "job_id": 15189,
+        "score": -0.4138,
+        "text": "[title] Commissioned Sales Rep - Nationwide [company_profile] urltoken is looking for people who want to have a lot of fun and make money at the same time! If You Want To:Work From Home Part-Time!Have Unlimited Commission Potential!Get Started Today To Make Money Today!Come and visit us today at: ur"
+      },
+      {
+        "job_id": 1352,
+        "score": -0.4216,
+        "text": "[title] Office Manager [description] Cambrian Innovation is seeking a talented and motivated Office Manager. Candidates should be highly organized, detail-oriented, and eager to be in a fast-paced business environment. The Office Manager is an essential role and will be responsible for a wide range "
+      }
+    ],
+    "false_negatives": [
+      {
+        "job_id": 8421,
+        "score": -1.0001,
+        "text": "[title] Lead Business Analyst [description] Job Title: Lead Business AnalystLocation: NYC, NYDuration: 6+ Months Contract In-person interview.Job Description:Business Analyst - API, Amazon SWF Elicit customer-focused requirements from stakeholders and subject matter experts for your area (initially "
+      },
+      {
+        "job_id": 17741,
+        "score": -0.8746,
+        "text": "[title] Brand & Logo Design Contest [description] Calling all hungry, young & fresh designers!!!! We want you for a brand & logo design contest. Local startup business is looking for identity designs. Who are we:This Goes ToWhat we do:Our core promise to our clients is to help them to build legacy t"
+      },
+      {
+        "job_id": 17599,
+        "score": -0.8106,
+        "text": "[title] Real Estate & Insurance Professionals [company_profile] Elite Realty Services was formed in 2004 by its Founder, Robert Do, who originally owned and operated several Coldwell Banker offices. Realizing the Franchise had some limitations in their services to the public and to its agents, he de"
+      },
+      {
+        "job_id": 17561,
+        "score": -0.7592,
+        "text": "[title] Job for freelancer working in Saudi Arabia [description] Hundreds of Freelance Jobs available every month for freelance designers, developers, writers and bloggers. Part of SaudiLancer - the most popular Freelance Blog and Community online | urltoken URL: www. urltoken [requirements] Freelan"
+      },
+      {
+        "job_id": 2928,
+        "score": -0.7112,
+        "text": "[title] LEAN Program Manager, Carol Stream, IL [description] The LEAN Programs Manager will lead strategic, enterprise-level initiatives to deliver short term results as well as long term sustainability. This will include facilitating tactical and strategic kaizens with senior business leaders, prom"
+      }
+    ]
+  }
+}

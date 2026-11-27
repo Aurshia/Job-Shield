@@ -1,0 +1,14 @@
+id,model,params,threshold_rule,threshold,precision,recall,f1,pr_auc,tp,fp,fn,tn
+0,majority,{},baseline: always predicts the majority class,1.0,0.0,0.0,0.0,0.045,0,0,102,2166
+1,logreg,"{'C': '0.1', 'class_weight': 'None'}",highest recall with precision >= 0.6,0.05991,0.6212,0.8039,0.7009,0.8036,82,50,20,2116
+2,svm,"{'C': '0.1', 'class_weight': 'None'}",highest recall with precision >= 0.6,-0.723706,0.6741,0.8922,0.7679,0.8982,91,44,11,2122
+3,logreg,"{'C': '0.1', 'class_weight': 'balanced'}",highest recall with precision >= 0.6,0.481403,0.6,0.8529,0.7045,0.8401,87,58,15,2108
+4,svm,"{'C': '0.1', 'class_weight': 'balanced'}",highest recall with precision >= 0.6,-0.244101,0.6284,0.9118,0.744,0.8988,93,55,9,2111
+5,logreg,"{'C': '1.0', 'class_weight': 'None'}",highest recall with precision >= 0.6,0.082273,0.6519,0.8627,0.7426,0.8614,88,47,14,2119
+6,svm,"{'C': '1.0', 'class_weight': 'None'}",highest recall with precision >= 0.6,-0.71116,0.6049,0.9608,0.7424,0.9239,98,64,4,2102
+7,logreg,"{'C': '1.0', 'class_weight': 'balanced'}",highest recall with precision >= 0.6,0.353766,0.6,0.9118,0.7237,0.8916,93,62,9,2104
+8,svm,"{'C': '1.0', 'class_weight': 'balanced'}",highest recall with precision >= 0.6,-0.587357,0.6049,0.9608,0.7424,0.9134,98,64,4,2102
+9,logreg,"{'C': '10.0', 'class_weight': 'None'}",highest recall with precision >= 0.6,0.056586,0.6414,0.9118,0.753,0.9038,93,52,9,2114
+10,svm,"{'C': '10.0', 'class_weight': 'None'}",highest recall with precision >= 0.6,-0.679323,0.6443,0.9412,0.7649,0.9146,96,53,6,2113
+11,logreg,"{'C': '10.0', 'class_weight': 'balanced'}",highest recall with precision >= 0.6,0.15548,0.6144,0.9216,0.7373,0.9071,94,59,8,2107
+12,svm,"{'C': '10.0', 'class_weight': 'balanced'}",highest recall with precision >= 0.6,-0.634374,0.669,0.951,0.7854,0.9144,97,48,5,2118

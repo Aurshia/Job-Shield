@@ -1,0 +1,116 @@
+{
+  "model": "svm",
+  "params": {
+    "C": "1.0",
+    "class_weight": "None"
+  },
+  "test_metrics": {
+    "threshold": -0.71116,
+    "precision": 0.5082,
+    "recall": 0.9118,
+    "f1": 0.6526,
+    "pr_auc": 0.897,
+    "tp": 93,
+    "fp": 90,
+    "fn": 9,
+    "tn": 2076
+  },
+  "majority_baseline_test_metrics": {
+    "threshold": 1.0,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "pr_auc": 0.045,
+    "tp": 0,
+    "fp": 0,
+    "fn": 102,
+    "tn": 2166
+  },
+  "test_errors": {
+    "false_positives": [
+      {
+        "job_id": 8344,
+        "score": 0.2581,
+        "text": "[title] Writing Job [description] We are a company looking for qualified individuals to help out with writing tasks such as:- short stories- movie scripts- magazines- ebooks- articles- news feeds- blog posts- PR websites\u2026 and more. Job Duties Include:- Draft and create content for lifestyle and heal"
+      },
+      {
+        "job_id": 1670,
+        "score": -0.0563,
+        "text": "[title] Office PA/Receptionist [description] Job Duties Include: \u2022 Deliveries and pick ups as needed (must have reliable transportation) \u2022 Scanning Documents \u2022 Answering multi line phone system \u2022 Placing orders for office supplies \u2022 Greeting clients \u2022 Light data entry \u2022 General daily support for our"
+      },
+      {
+        "job_id": 1165,
+        "score": -0.2266,
+        "text": "[title] Assistant Manager [description] This is an exciting job opportunity for those who would like to an individual to join innovative company. The company is seeking an ambitious assistent's to take on the position of a Manager. Work with a young and dynamic team in a company that values aspirati"
+      },
+      {
+        "job_id": 17383,
+        "score": -0.3768,
+        "text": "[title] Warehouse Office Manager [description] This position provides office support with a variety of clerical and customer service activities and related tasks for the new, Lawrenceville, GA Warehouse location. This position will also be responsible for various warehouse duties. [requirements] Ess"
+      },
+      {
+        "job_id": 779,
+        "score": -0.3845,
+        "text": "[title] GREAT Bookkeeper Position Available [description] ARE YOU:\u2022 A person of integrity with great people skills?\u2022 A person with a positive outlook on life?\u2022 Able to multi-task and work under pressure?\u2022 Looking for full-time work with benefits?If so, look no further for your NEW CAREER!Our client,"
+      },
+      {
+        "job_id": 1768,
+        "score": -0.3878,
+        "text": "[title] Accounting/Data entry [description] Responsibilities :\u2022 Responsible for the delivery of outstanding customer service. \u2022 Answer inbound communications (phone calls and emails in the future) from individuals regarding general questions, including providing data on necessary forms, and status o"
+      },
+      {
+        "job_id": 13601,
+        "score": -0.395,
+        "text": "[title] Accounting Clerk $20/hr [description] The Accounting clerk will work in a team environment providing general clerical, accounting and office support. Primary duties will include but are not limited to: data entry (both numerical and alphabetical) , filing, bank statement reconciliation. Gene"
+      },
+      {
+        "job_id": 2606,
+        "score": -0.4038,
+        "text": "[title] Data Entry Operator [company_profile] Hiring made easy for Digital Jobs [description] BIPIO, a leader in data capture services, is currently seeking applications for Data Entry Operators to join its team.Job ProfileAs a Data Entry Operator, you will be responsible to efficient and accurately"
+      }
+    ],
+    "false_negatives": [
+      {
+        "job_id": 15931,
+        "score": -1.094,
+        "text": "[title] Software Development engineer [description] Position: Software Development EngineerLocation: Groveport, OHDuration: 6+ months Contract to Hire Skills:Java J2EEAgileJSPJBDCWeb servicesOracleSOAHibernateiBatis Major Responsibilities include :Works collaboratively with technical and business te"
+      },
+      {
+        "job_id": 12312,
+        "score": -1.0349,
+        "text": "[title] Customer Service position [company_profile] Fab is the place to discover the most exciting things for your life. Our modern, urban-inspired products allow everyone to design their lives and express their personal sense of style. Always unique, well-designed, and of the highest quality. Fab. "
+      },
+      {
+        "job_id": 1203,
+        "score": -0.9981,
+        "text": "[title] Big Data Engineer [description] Position: Big Data EngineerLocation: San Francisco, CADuration: 6+ months CTH Skills:BIHadoop-Java MapReduce-RDBMS-Job Description:Senior Business Intelligence engineer for Advanced Analytics overall theme. Guide and move forward an advanced system providing s"
+      },
+      {
+        "job_id": 1879,
+        "score": -0.9953,
+        "text": "[title] KMC [description] This is for the KMC project.We are looking for someone who is reliable and has the ability to work between 8-11 hours each week. This would include potentially over Christmas break, but we will manage the program so that the workers can split the break in half and only work"
+      },
+      {
+        "job_id": 2445,
+        "score": -0.95,
+        "text": "[title] Urgent Requirement For The Position Technical Lead - Rhomobile Technical Mobility Lead Developer [description] 1. Technical Lead - Rhomobile Technical Mobility Lead Developer NOTES- In case if Rhomobile is difficult to find, Please find people with expertise in Android development with, DOJO"
+      },
+      {
+        "job_id": 5167,
+        "score": -0.9353,
+        "text": "[title] Final Expense Agent [description] Normal 0 false false false EN-US X-NONE X-NONE /* Style Definitions */ urltoken {mso-style-name:\"Table Normal\";mso-tstyle-rowband-size:0;mso-tstyle-colband-size:0;mso-style-noshow:yes;mso-style-priority:99;mso-style-qformat:yes;mso-style-parent:\"\";mso-paddin"
+      },
+      {
+        "job_id": 3464,
+        "score": -0.8749,
+        "text": "[title] Business Development Manager [description] We are currently looking for a client-focused and results-driven Business Development Manager to join our team.Working with market leading products and backed by a strong training and development team, this role focuses on developing you and your te"
+      },
+      {
+        "job_id": 5354,
+        "score": -0.8732,
+        "text": "[title] Sales Rep Needed $$$$$$$$$$$ [description] Alliance is looking for people who are passionate about both the work they do and the life they live.\u200b We are a high energy, goal oriented organization who is seeking out like minded professionals to assist our organization in continued growth.\u200b All"
+      }
+    ]
+  },
+  "note": "Evaluated once, after model and threshold were fixed on validation."
+}
