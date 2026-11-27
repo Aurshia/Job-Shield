@@ -1,0 +1,171 @@
+{
+  "rows": 17880,
+  "columns": [
+    "job_id",
+    "title",
+    "location",
+    "department",
+    "salary_range",
+    "company_profile",
+    "description",
+    "requirements",
+    "benefits",
+    "telecommuting",
+    "has_company_logo",
+    "has_questions",
+    "employment_type",
+    "required_experience",
+    "required_education",
+    "industry",
+    "function",
+    "fraudulent"
+  ],
+  "job_id_unique": true,
+  "class_counts": {
+    "real": 17014,
+    "fraudulent": 866
+  },
+  "fraud_share": 0.0484,
+  "imbalance_ratio_real_per_fraud": 19.6,
+  "missing_share": {
+    "salary_range": 0.84,
+    "department": 0.646,
+    "required_education": 0.453,
+    "benefits": 0.403,
+    "required_experience": 0.394,
+    "function": 0.361,
+    "industry": 0.274,
+    "employment_type": 0.194,
+    "company_profile": 0.185,
+    "requirements": 0.151,
+    "location": 0.019,
+    "description": 0.0,
+    "title": 0.0,
+    "job_id": 0.0,
+    "telecommuting": 0.0,
+    "has_questions": 0.0,
+    "has_company_logo": 0.0,
+    "fraudulent": 0.0
+  },
+  "duplicates": {
+    "exact_rows_ignoring_job_id": 281,
+    "same_title_and_description": 2093,
+    "duplicate_groups_with_conflicting_labels": 0
+  },
+  "median_text_length_by_class": {
+    "title": {
+      "real": 25,
+      "fraudulent": 28
+    },
+    "company_profile": {
+      "real": 588,
+      "fraudulent": 0
+    },
+    "description": {
+      "real": 1027,
+      "fraudulent": 844
+    },
+    "requirements": {
+      "real": 476,
+      "fraudulent": 249
+    },
+    "benefits": {
+      "real": 47,
+      "fraudulent": 36
+    }
+  },
+  "empty_description": 2,
+  "description_under_50_chars": 25,
+  "missing_as_signal": {
+    "company_profile": {
+      "fraud_rate_if_missing": 0.177,
+      "fraud_rate_if_present": 0.019
+    },
+    "requirements": {
+      "fraud_rate_if_missing": 0.057,
+      "fraud_rate_if_present": 0.047
+    },
+    "benefits": {
+      "fraud_rate_if_missing": 0.05,
+      "fraud_rate_if_present": 0.047
+    },
+    "salary_range": {
+      "fraud_rate_if_missing": 0.043,
+      "fraud_rate_if_present": 0.078
+    },
+    "department": {
+      "fraud_rate_if_missing": 0.046,
+      "fraud_rate_if_present": 0.053
+    }
+  },
+  "fraud_rate_by_flag": {
+    "telecommuting": {
+      "0": 0.047,
+      "1": 0.083
+    },
+    "has_company_logo": {
+      "0": 0.159,
+      "1": 0.02
+    },
+    "has_questions": {
+      "0": 0.068,
+      "1": 0.028
+    }
+  },
+  "fraud_rate_by_employment_type": {
+    "Contract": {
+      "fraud_rate": 0.029,
+      "count": 1524
+    },
+    "Full-time": {
+      "fraud_rate": 0.042,
+      "count": 11620
+    },
+    "MISSING": {
+      "fraud_rate": 0.069,
+      "count": 3471
+    },
+    "Other": {
+      "fraud_rate": 0.066,
+      "count": 227
+    },
+    "Part-time": {
+      "fraud_rate": 0.093,
+      "count": 797
+    },
+    "Temporary": {
+      "fraud_rate": 0.008,
+      "count": 241
+    }
+  },
+  "masked_tokens_and_html": {
+    "description": {
+      "url_tokens": 3262,
+      "email_tokens": 592,
+      "phone_tokens": 329,
+      "literal_at_sign": 92,
+      "html_tags": 0
+    },
+    "requirements": {
+      "url_tokens": 978,
+      "email_tokens": 131,
+      "phone_tokens": 36,
+      "literal_at_sign": 16,
+      "html_tags": 0
+    },
+    "company_profile": {
+      "url_tokens": 1948,
+      "email_tokens": 303,
+      "phone_tokens": 190,
+      "literal_at_sign": 88,
+      "html_tags": 0
+    },
+    "benefits": {
+      "url_tokens": 712,
+      "email_tokens": 342,
+      "phone_tokens": 53,
+      "literal_at_sign": 195,
+      "html_tags": 0
+    }
+  }
+}
