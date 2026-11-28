@@ -3,6 +3,8 @@ from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
 from app.api.analyze import router as analyze_router
+from app.api.explain import router as explain_router
+from app.core.config import settings
 from app.ml import service
 
 app = FastAPI(title="JobShield")
@@ -15,14 +17,13 @@ app.add_middleware(
 )
 
 app.include_router(analyze_router)
-
-OLLAMA_URL = "http://127.0.0.1:11434"
+app.include_router(explain_router)
 
 
 @app.get("/api/health")
 def health():
     try:
-        r = httpx.get(f"{OLLAMA_URL}/api/tags", timeout=2)
+        r = httpx.get(f"{settings.ollama_url}/api/tags", timeout=2)
         ollama = "ok" if r.status_code == 200 else "error"
     except httpx.HTTPError:
         ollama = "unreachable"
