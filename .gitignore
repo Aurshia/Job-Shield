@@ -7,3 +7,6 @@ dist/
 data/raw/
 
 data/processed/
+
+*.db
+data/jobshield.db
